@@ -1,0 +1,303 @@
+*{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+@keyframes slideIn {
+    from {
+      opacity: 0;
+      transform: translateY(-50px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    /* margin-bottom: 0.5em; */
+}
+
+.search-profile {
+    display: flex;
+    align-items: center;
+}
+
+.search-form input {
+    width: 250px;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-form input:focus{
+    width: 280px;
+}
+
+.search-form button {
+    background-color: #4CAF50;
+    color: #ecf0f1;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    margin-left: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.search-form button:hover {
+    background-color: #45a049;
+}
+
+.profile-icon {
+    margin-left: 10px;
+    font-size: 32px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.profile-icon:hover {
+    color: #3498db;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 20px;
+    height: 100%;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    text-align: center;
+    padding: 0.5em 0em 0.5em 0em;
+    font-size: 200%;
+    color: #ecf0f1;
+    cursor: pointer;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.sidebar a{
+    text-decoration: none;
+    list-style: none;
+    color: #FFF;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    transition: background-color 0.3s, color 0.3s, transform 0.3s;
+}
+
+.sidebar ul li a i {
+    margin-right: 10px;
+    transition: color 0.3s;
+    font-size: 20px;
+}
+
+.sidebar ul li a:hover {
+    background-color: #2980b9;
+    transform: scale(1.05);
+    border-radius: 5px;
+}
+
+/* .sidebar ul li a:hover i {
+    color: #3498db;
+} */
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #bdc3c7;
+    margin: 10px 0 40px 0px;
+}
+
+.main-content {
+    flex: 1;
+    background-color: #ecf0f1;
+    padding: 0px 20px;
+    overflow-y: auto;
+    height: 100%;
+    transition: margin-left 0.3s ease-in-out;
+    position: relative;
+    z-index: 1;
+    animation: slideIn 1s ease-out;
+}
+
+.content {
+    display: none;
+    background-color: #fff;
+    opacity: 1;
+    transform: translateY(10px);
+    transition: all 0.5s ease-in-out;
+    animation: slideIn 1s ease-out;
+    animation: slideIn 1s ease-out;
+}
+
+.content.active {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+    animation: slideIn 1s ease-out;
+    padding: 10px 20px 20px 20px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ajout eleves */
+
+.espace_ajout{
+    width: 95%;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 10px;
+    padding-top: 1em;
+}
+
+/* .espace_ajout_gauche{
+    display: flex;
+    flex-direction: column;
+}
+
+.espace_ajout_droit{
+    display: flex;
+    flex-direction: column;
+} */
+
+.espace_ajout input{
+    width: 250px;
+    padding: 12px 10px;
+    margin: 1em 0em;
+    outline: none;
+    border-radius: 5px;
+    border: 1px solid #606060;
+}
+
+.espace_ajout input:focus{
+    border: 1.5px solid #2980b9;
+    transition: border 0.3s ease all;
+}
+
+.espace_ajout select{
+    width: 270px;
+    padding: 12px 10px;
+    margin: 1em 0em;
+    outline: none;
+    border-radius: 5px;
+    border: 1px solid #606060;
+}
+
+.espace_ajout select:focus{
+    border: 1.5px solid #2980b9;
+    transition: border 0.3s ease all;
+}
+
+.espace_ajout label{
+    padding: 10px 0px;
+    color: #606060;
+}
+
+form .btn_ajout_eleves{
+    background-color: #2980b9;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    transition: background-color 0.3s ease;
+    /* margin-bottom: 2em; */
+}
+
+/* Liste des élèves */
+
+.espace_liste_eleves{
+    width: 100%;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-top: 1em;
+}
+
+.espace_liste_eleves label{
+    color: #606060;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+thead th{
+    text-align: center;
+}
+td{
+    padding: 12px 5px;
+}
+th {
+    background-color: #f2f2f2;
+    text-align: left;
+}
+table button{
+    padding: 8px;
+    background-color: #2c3e50;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    color: #FFF;
+}
+
+table button a{
+    color: #FFF;
+    text-decoration: none;
+}
+
+table .attribuer{
+    background-color: #45a049;
+}
+table .modifier{
+    background-color: #3498db;
+}
+table .supprimer{
+    background-color: #d00909;
+}
+
+/* Alerte */
